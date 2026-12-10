@@ -1,35 +1,29 @@
-![Latent Knowledge in Large Foundation Models. A highlighted path connects internal representations to an observed output.](assets/cover.svg)
-
 # Awesome Latent Knowledge Papers
 
 **English** · [简体中文](README.zh-CN.md)
 
-A reading companion to **Understanding and Harnessing Latent Knowledge in Large Foundation Models**. Latent knowledge is what a model has already learned but expresses or uses only partially under the task and access conditions being tested.
+A model can miss a fact in one question and recall it when the question is rephrased. Our survey, **Understanding and Harnessing Latent Knowledge in Large Foundation Models**, examines what a model has learned, when it can express that knowledge, and which information actually guides its decisions.
 
-[Project page](https://latentknowledge.org/) · [Nine evidence comparisons](guides/evidence.md) · [Full reference index](references/README.md)
+[Project page](https://latentknowledge.org/) · [Evidence from representative studies](guides/evidence.md)
 
-## Read by research question
+## Survey roadmap
 
-| Section | Topic | Question to take into the literature |
-|:--:|---|---|
-| 1 | [Introduction](guides/01-introduction.md) | When does a correct answer show what the model knows? |
-| 2 | [Foundations and organization](guides/02-foundations.md) | Under what conditions does prior learning count as latent? |
-| 3 | [Discovery and validation](guides/03-discovery.md) | Which experiments separate readable information from information used in a decision? |
-| 4 | [Elicitation and control](guides/04-elicitation.md) | What supplied the information behind an improved answer? |
-| 5 | [Transfer and fusion](guides/05-transfer.md) | What can the recipient do on new inputs, and does it still need the donor? |
-| 6 | [Evaluation of knowledge and capabilities](guides/06-evaluation.md) | How stable is access to an item, and how well does an internal signal predict reliability? |
-| 7 | [Challenges and future directions](guides/07-open-questions.md) | What independent observation could validate or overturn a model-derived claim? |
+![Sections 1 and 2 introduce access conditions. Sections 3–6 cover discovery, elicitation, transfer, and evaluation. Section 7 develops open questions.](assets/roadmap-en.svg)
 
-## One scene, three tests
+| Section | Research question |
+|---|---|
+| [1 · Introduction](guides/01-introduction.md) | When does a correct answer show what the model knows? |
+| [2 · Foundations and organization](guides/02-foundations.md) | Under what conditions does prior learning count as latent? |
+| [3 · Discovery and validation](guides/03-discovery.md) | Which experiments separate readable information from information used in a decision? |
+| [4 · Elicitation and control](guides/04-elicitation.md) | What supplied the information behind an improved answer? |
+| [5 · Transfer and fusion](guides/05-transfer.md) | What can the recipient do on new inputs, and does it still need the donor? |
+| [6 · Evaluation of knowledge and capabilities](guides/06-evaluation.md) | How stable is access to an item, and how well does an internal signal predict reliability? |
+| [7 · Challenges and future directions](guides/07-open-questions.md) | What independent observation could validate or overturn a model-derived claim? |
 
-Swap a cup and a book. Does the answer follow the scene? If the model still answers incorrectly, can a probe read the correct relation from its frozen states? Now keep the image fixed and intervene on the candidate signal. A predicted change in the answer tests a different claim about the role of that signal in the decision.
+## What can a probe tell us?
 
-<p align="center"><a href="guides/evidence.md"><img src="assets/spatial-evidence.svg" width="660" alt="Swapping the objects, probing a frozen state, and intervening on a candidate signal support different conclusions."></a></p>
+Suppose a model says the cup is on the right when the image places it on the left. A probe may still recover the correct relation. Four details determine how to interpret that result.
 
-[Compare the controls, findings, and limits of nine representative studies →](guides/evidence.md)
+![A cup-and-book example connects knowledge content, internal carrier, research operation and validation evidence.](assets/evidence-map-en.svg)
 
-## Find a source by its citation number
-
-The chapter guides follow the survey’s numbering. Start with a subsection to see what it cites, or look up a reference to see where it appears. The index follows the **December 9, 2026** manuscript and includes all **482 references**, from empirical studies to technical reports and background readings.
-
-[Browse references 1–482](references/README.md) · [Download the structured bibliography](data/references.json)
+[See how this distinction plays out in nine experiments →](guides/evidence.md)

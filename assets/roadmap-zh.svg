@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="670" viewBox="0 0 768 670" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">综述的七章如何衔接</title><desc id="desc">第 1、2 章界定研究问题和访问条件，第 3 至 6 章分别研究发现、调控、迁移与评估，第 7 章从这些问题引出未来研究方向。</desc>
+<rect width="768" height="670" rx="16" fill="#FCFBF6"/>
+<rect x="0" y="0" width="768" height="87" rx="16" fill="#19382F"/>
+<rect x="0" y="58" width="768" height="29" rx="0" fill="#19382F"/>
+<text id="headline" x="31" y="56" fill="#F6F4E4" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="bold" text-anchor="start">综述的七章如何衔接</text>
+<path d="M42 181 V198 H726 V181" fill="none" stroke="#BACAC0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M384 198 V217" fill="none" stroke="#25715E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="section1" x="34" y="132" fill="#25715E" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="bold" text-anchor="start">§1</text>
+<text id="heading1" x="81" y="132" fill="#19382F" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="27" font-weight="bold" text-anchor="start">引言</text>
+<text id="description1" x="34" y="165" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="normal" text-anchor="start">学习与外部表现之间的落差</text>
+<text id="section2" x="407" y="132" fill="#25715E" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="bold" text-anchor="start">§2</text>
+<text id="heading2" x="454" y="132" fill="#19382F" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="27" font-weight="bold" text-anchor="start">基础与组织</text>
+<text id="description2" x="407" y="165" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="normal" text-anchor="start">知识内容、内部载体与访问条件</text>
+<rect x="24" y="219" width="720" height="297" rx="10" fill="#EBF1E8"/>
+<text id="core-head" x="43" y="257" fill="#25715E" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="bold" text-anchor="start">四个核心研究问题</text>
+<path d="M44 272 H724" fill="none" stroke="#BACAC0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M385 288 V501" fill="none" stroke="#BACAC0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 392 H724" fill="none" stroke="#BACAC0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="id3" x="42" y="313" fill="#25715E" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="bold" text-anchor="start">§3</text>
+<text id="heading3" x="85" y="313" fill="#19382F" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23.5" font-weight="bold" text-anchor="start">发现与验证</text>
+<text id="body3-0" x="42" y="347" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="normal" text-anchor="start">哪些信息可被读出？</text>
+<text id="body3-1" x="42" y="372" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="normal" text-anchor="start">它会影响模型的回答吗？</text>
+<text id="id4" x="405" y="313" fill="#25715E" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="bold" text-anchor="start">§4</text>
+<text id="heading4" x="448" y="313" fill="#19382F" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23.5" font-weight="bold" text-anchor="start">激发与调控</text>
+<text id="body4-0" x="405" y="347" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="normal" text-anchor="start">哪些提示或干预会改变</text>
+<text id="body4-1" x="405" y="372" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="normal" text-anchor="start">模型对已有知识的调用？</text>
+<text id="id5" x="42" y="432" fill="#25715E" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="bold" text-anchor="start">§5</text>
+<text id="heading5" x="85" y="432" fill="#19382F" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23.5" font-weight="bold" text-anchor="start">迁移与融合</text>
+<text id="body5-0" x="42" y="466" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="normal" text-anchor="start">在新输入上，接收模型</text>
+<text id="body5-1" x="42" y="491" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="normal" text-anchor="start">可以复用哪些知识？</text>
+<text id="id6" x="405" y="432" fill="#25715E" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="bold" text-anchor="start">§6</text>
+<text id="heading6" x="448" y="432" fill="#19382F" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23.5" font-weight="bold" text-anchor="start">评估</text>
+<text id="body6-0" x="405" y="466" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="normal" text-anchor="start">换一种访问条件或问法，</text>
+<text id="body6-1" x="405" y="491" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="normal" text-anchor="start">模型还能稳定调用知识吗？</text>
+<path d="M384 516 V542" fill="none" stroke="#25715E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="384" cy="543" r="4" fill="#25715E" stroke="none" stroke-width="1"/>
+<text id="sec7" x="42" y="582" fill="#B57637" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="bold" text-anchor="start">§7</text>
+<text id="heading7" x="90" y="582" fill="#19382F" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="29" font-weight="bold" text-anchor="start">挑战与未来方向</text>
+<text id="body7-0" x="42" y="620" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="normal" text-anchor="start">从模型中提炼的结论能否经受独立检验？</text>
+<text id="body7-1" x="42" y="647" fill="#38574A" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="normal" text-anchor="start">当条件改变时，应如何修订它？</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 685" width="800" height="685" role="img" aria-labelledby="spatial-title spatial-desc">
+  <title id="spatial-title">一个空间关系，三种潜在知识检验</title>
+  <desc id="spatial-desc">交换杯子和书的位置，用同一个问题检验模型的回答是否随场景改变。用探针读取冻结表征，检验相对位置是否可读。保持输入不变，干预候选信号并与匹配的对照比较，检验它能否影响回答。</desc>
+  <defs>
+    <g id="cup" stroke-linejoin="round">
+      <ellipse cx="38" cy="71" rx="42" ry="5.6" fill="#D9DFD3"/>
+      <path d="M59 29 L69 29 C87 29 85 57 65 58 L57 58" fill="none" stroke="#27685F" stroke-width="8"/>
+      <path d="M6 22 Q6 16 34 16 Q63 16 64 22 L61 55 Q59 70 39 72 L27 72 Q9 69 8 53 Z" fill="#338A79" stroke="#255F57" stroke-width="2.4"/>
+      <path d="M10 30 Q35 39 61 29 L61 34 Q35 43 11 35 Z" fill="#5DA594"/>
+      <ellipse cx="35" cy="22" rx="29" ry="8" fill="#BBE1CD" stroke="#255F57" stroke-width="2.2"/>
+      <ellipse cx="35" cy="23" rx="23" ry="4.3" fill="#4D4136"/>
+      <path d="M16 40 L17 52 Q18 59 23 62" fill="none" stroke="#9AC8B2" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="book" stroke-linejoin="round">
+      <ellipse cx="48" cy="72" rx="50" ry="4.7" fill="#DCDFD3"/>
+      <path d="M2 51 L51 29 L99 45 L98 59 L49 77 L1 64 Z" fill="#BC7439" stroke="#854827" stroke-width="2.4"/>
+      <path d="M51 67 L97 50 L97 57 L51 73 Z" fill="#FBEAC3"/>
+      <path d="M3 53 L49 67 L49 73 L4 60 Z" fill="#E2C895"/>
+      <path d="M1 46 L51 24 L100 40 L51 61 Z" fill="#E7A75A" stroke="#92522E" stroke-width="2.4"/>
+      <path d="M1 46 L51 61 L51 67 L1 52 Z" fill="#CD8646" stroke="#92522E" stroke-width="1.8"/>
+      <path d="M51 61 L100 40 L100 46 L51 67 Z" fill="#F7E4B9" stroke="#92522E" stroke-width="1.8"/>
+      <path d="M17 40 L66 55" fill="none" stroke="#AF6633" stroke-width="2.3"/>
+      <path d="M49 34 L68 40 M46 38 L60 42.5" stroke="#A76033" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="800" height="685" rx="20" fill="#FAFAF5"/>
+  <rect x="1" y="1" width="798" height="683" rx="20" fill="none" stroke="#C9D2CD" stroke-width="2"/>
+  <path d="M20 1 H780 Q799 1 799 20 V106 H1 V20 Q1 1 20 1Z" fill="#173831"/>
+  <g font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="31" y="34" fill="#BBDED0" font-size="17" letter-spacing="1.5" font-weight="bold">空间关系实验</text>
+    <text x="30" y="79" fill="#FFFFF2" font-size="34" font-weight="bold">杯子在书的哪一侧？</text>
+
+    <rect x="31" y="127" width="311" height="138" rx="13" fill="#F0F1E7" stroke="#D9DDD0" stroke-width="1.5"/>
+    <rect x="458" y="127" width="311" height="138" rx="13" fill="#F0F1E7" stroke="#D9DDD0" stroke-width="1.5"/>
+    <g stroke="#CAD4C7" stroke-width="2" stroke-linecap="round">
+      <path d="M52 215 H320 M479 215 H747"/>
+    </g>
+    <use xlink:href="#cup" transform="translate(75 143) scale(.97)"/>
+    <use xlink:href="#book" transform="translate(202 143) scale(.97)"/>
+    <use xlink:href="#book" transform="translate(500 143) scale(.97)"/>
+    <use xlink:href="#cup" transform="translate(640 143) scale(.97)"/>
+    <text x="186.5" y="249" fill="#25463E" font-size="21" text-anchor="middle" font-weight="bold">杯子在左</text>
+    <text x="613.5" y="249" fill="#25463E" font-size="21" text-anchor="middle" font-weight="bold">杯子在右</text>
+    <g stroke="#647D6F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none">
+      <path d="M375 175 H426 L417 167 M425 191 H374 L383 199"/>
+    </g>
+    <text x="400" y="230" fill="#486156" font-size="18" text-anchor="middle">交换位置</text>
+
+    <path d="M31 284 H769 M31 413 H769 M31 539 H769" stroke="#D4DBD3" stroke-width="1.6"/>
+
+    <rect x="32" y="305" width="54" height="54" rx="15" fill="#D5EAE1"/>
+    <g stroke="#256F59" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M47 321 H70 Q73 321 73 324 V335 Q73 338 70 338 H57 L49 344 L50 338 H47 Q44 338 44 335 V324 Q44 321 47 321Z"/>
+      <path d="M50 329 H66"/>
+    </g>
+    <text x="105" y="329" font-size="26" fill="#1D4E40" font-weight="bold">行为表达</text>
+    <text x="105" y="362" font-size="22" fill="#263B34">交换物体前后，保持问题相同。</text>
+    <text x="105" y="390" font-size="22" fill="#263B34">模型的回答是否随场景改变？</text>
+
+    <rect x="32" y="432" width="54" height="54" rx="15" fill="#DEE8F1"/>
+    <g stroke="#3D6282" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M44 458 Q59 441 74 458 Q59 475 44 458Z"/>
+      <circle cx="59" cy="458" r="4.5"/>
+    </g>
+    <text x="105" y="456" font-size="26" fill="#325875" font-weight="bold">表征读出</text>
+    <text x="105" y="489" font-size="22" fill="#263B34">在未参与训练的场景上，用探针读取冻结模型的状态。</text>
+    <text x="105" y="517" font-size="22" fill="#263B34">模型答错时，探针还能读出正确的相对位置吗？</text>
+
+    <rect x="32" y="558" width="54" height="54" rx="15" fill="#F4E1D5"/>
+    <g stroke="#975234" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M45 576 H73 M45 585 H73 M45 594 H73"/>
+      <circle cx="53" cy="576" r="3.6" fill="#F4E1D5"/>
+      <circle cx="66" cy="585" r="3.6" fill="#F4E1D5"/>
+      <circle cx="57" cy="594" r="3.6" fill="#F4E1D5"/>
+    </g>
+    <text x="105" y="582" font-size="26" fill="#82482F" font-weight="bold">对决策的影响</text>
+    <text x="105" y="615" font-size="22" fill="#263B34">保持场景不变，改变候选内部信号。</text>
+    <text x="105" y="644" font-size="22" fill="#263B34">与匹配的对照相比，回答是否按预测的方向改变？</text>
+  </g>
+</svg>
