@@ -8,7 +8,9 @@ A model can miss a fact in one question and recall it when the question is rephr
 
 ## Survey roadmap
 
-![Sections 1 and 2 introduce access conditions. Sections 3–6 cover discovery, elicitation, transfer, and evaluation. Section 7 develops open questions.](assets/roadmap-en.svg)
+[![Figure 1. The survey follows a spatial judgment about a cup and a book through discovery, elicitation, transfer and evaluation.](assets/fig-01.webp)](assets/fig-01.webp)
+
+**Figure 1.** The cup and book anchor a question that runs through the survey. Can another model reuse the same spatial knowledge on a new scene?
 
 | Section | Research question |
 |---|---|
@@ -22,8 +24,8 @@ A model can miss a fact in one question and recall it when the question is rephr
 
 ## What can a probe tell us?
 
-Suppose a model says the cup is on the right when the image places it on the left. A probe may still recover the correct relation. Four details determine how to interpret that result.
+[![Figure 4. In a birthplace example, the model answers Paris, a probe recovers Warsaw, and restoring a candidate signal changes the answer.](assets/fig-04.webp)](assets/fig-04.webp)
 
-![A cup-and-book example connects knowledge content, internal carrier, research operation and validation evidence.](assets/evidence-map-en.svg)
+**Figure 4.** In this example, a probe recovers Warsaw even though the model answers Paris. Restoring a candidate signal lets us test whether it can change the answer.
 
 [See how this distinction plays out in nine experiments →](guides/evidence.md)

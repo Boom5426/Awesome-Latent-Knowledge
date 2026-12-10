@@ -7,9 +7,11 @@
 
 Suppose a model correctly places a cup to the left of a book. Did it use the image? In the framework of §2.6, the **content** is the spatial relation, and a candidate **carrier** is the hidden state at a particular layer. The **operation** determines what counts as **evidence**. Swapping the objects tests whether the answer tracks the scene. Decoding their relation from a frozen state tests what a reader can recover. Altering that state while holding the image fixed tests whether the signal can influence the model’s own answer.
 
-Table 3 of the survey applies these distinctions to nine experiments.
+[![Figure 6. Clean, noisy and patched runs localize where restoring a hidden state raises the probability of Seattle.](../assets/fig-06.webp)](../assets/fig-06.webp)
 
-![Three tests of a spatial relation by swapping objects, probing a frozen state, and intervening on an internal signal.](../assets/spatial-evidence.svg)
+**Figure 6.** After noise disrupts factual recall, restoring one hidden state at a time reveals which token positions and layers help recover the answer “Seattle.”
+
+Table 3 of the survey applies these distinctions to nine experiments.
 
 ## Access, readout, and use
 
