@@ -22,10 +22,64 @@ A model can miss a fact in one question and recall it when the question is rephr
 | [6 · Evaluation of knowledge and capabilities](guides/06-evaluation.md) | How stable is access to an item, and how well does an internal signal predict reliability? |
 | [7 · Challenges and future directions](guides/07-open-questions.md) | What independent observation could validate or overturn a model-derived claim? |
 
-## What can a probe tell us?
+**Figure 2. A taxonomy of latent knowledge research across Sections 2–6**
+
+[![Figure 2. A taxonomy of latent knowledge research across Sections 2–6](assets/fig-02.webp)](assets/fig-02.webp)
+
+**Figure 3. Latent knowledge and its access conditions**
+
+[![Figure 3. Latent knowledge and its access conditions](assets/fig-03.webp)](assets/fig-03.webp)
 
 [![Figure 4. In a birthplace example, the model answers Paris, a probe recovers Warsaw, and restoring a candidate signal changes the answer.](assets/fig-04.webp)](assets/fig-04.webp)
 
 **Figure 4.** In this example, a probe recovers Warsaw even though the model answers Paris. Restoring a candidate signal lets us test whether it can change the answer.
 
 [See how this distinction plays out in nine experiments →](guides/evidence.md)
+
+**Figure 5. Probing representations for encoded concepts**
+
+[![Figure 5. Probing representations for encoded concepts](assets/fig-05.webp)](assets/fig-05.webp)
+
+**Figure 6. Causal tracing of factual recall**
+
+[![Figure 6. Causal tracing of factual recall](assets/fig-06.webp)](assets/fig-06.webp)
+
+**Figure 7. Elicitation and control of latent knowledge**
+
+[![Figure 7. Elicitation and control of latent knowledge](assets/fig-07.webp)](assets/fig-07.webp)
+
+**Figure 8. Task readouts from frozen representations**
+
+[![Figure 8. Task readouts from frozen representations](assets/fig-08.webp)](assets/fig-08.webp)
+
+**Figure 9. Local representation intervention and information-flow control**
+
+[![Figure 9. Local representation intervention and information-flow control](assets/fig-09.webp)](assets/fig-09.webp)
+
+**Figure 10. Transfer and fusion of latent knowledge**
+
+[![Figure 10. Transfer and fusion of latent knowledge](assets/fig-10.webp)](assets/fig-10.webp)
+
+**Figure 11. Selecting and testing a cross-model alignment**
+
+[![Figure 11. Selecting and testing a cross-model alignment](assets/fig-11.webp)](assets/fig-11.webp)
+
+**Figure 12. Source contributions and interference in knowledge fusion**
+
+[![Figure 12. Source contributions and interference in knowledge fusion](assets/fig-12.webp)](assets/fig-12.webp)
+
+**Figure 13. A framework for evaluating latent knowledge in foundation models**
+
+[![Figure 13. A framework for evaluating latent knowledge in foundation models](assets/fig-13.webp)](assets/fig-13.webp)
+
+**Figure 14. Capability domains involved in latent knowledge evaluation**
+
+[![Figure 14. Capability domains involved in latent knowledge evaluation](assets/fig-14.webp)](assets/fig-14.webp)
+
+**Figure 15. Four perspectives on knowledge representation stability**
+
+[![Figure 15. Four perspectives on knowledge representation stability](assets/fig-15.webp)](assets/fig-15.webp)
+
+**Figure 16. Five research directions for latent knowledge**
+
+[![Figure 16. Five research directions for latent knowledge](assets/fig-16.webp)](assets/fig-16.webp)
