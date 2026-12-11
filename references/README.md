@@ -1,13 +1,16 @@
 [Overview](../README.md)　|　**English** · [简体中文](README.zh-CN.md)
 
-# Reference index
+# References
 
-The numbers follow the survey. Each record links to the sections, figures, and tables that cite it.
+Browse by English title. Each entry links to the sections, figures, and tables in the survey that cite it.
 
-| References | First title |
-|---|---|
-| [1–100](001-100.md) | Learning versus performance: An integrative review |
-| [101–200](101-200.md) | Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch |
-| [201–300](201-300.md) | Network dissection: Quantifying interpretability of deep visual representations |
-| [301–400](301-400.md) | Cross-lingual activation steering for multilingual language models |
-| [401–482](401-482.md) | LoraRetriever: Input-aware LoRA retrieval and composition for mixed tasks in the wild |
+[A–D](a-d.md) · [E–H](e-h.md) · [I–M](i-m.md) · [N–R](n-r.md) · [S–Z](s-z.md)
+
+## Further reading
+
+This paper describes the LLaVA-1.5 model used in the MMBench experiment in Table 3.
+
+<a id="liu2024improved"></a>
+
+Haotian Liu, Chunyuan Li, Yuheng Li, and Yong Jae Lee. **Improved baselines with visual instruction tuning**. In 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 26286–26296. IEEE, 2024.  
+[Source](<https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Improved_Baselines_with_Visual_Instruction_Tuning_CVPR_2024_paper.pdf>) · [Table 3](../guides/02-foundations.md#table3)
